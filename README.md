@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi there, I'm Anita Prajapati<br><br>🎓 3rd Year IT Student | 💻 Backend Developer (Learning) | 🚀 Aspiring Software Engineer<br><br>🔭 Currently learning Spring Boot & Backend Development<br>🛠️ Building scalable backend projects and APIs<br>🧠 Strong foundation in Data Structures & Algorithms (350+ problems solved)<br>🌱 Exploring system design & real-world application development<br>🎯 Actively preparing for SDE Internships<br>⚡ Fun fact: I enjoy building backend systems and solving real-world problems
+👋 Hi there, I'm Anita Prajapati<br><br>🎓 Final Year IT Student | 💻 Backend Developer (Learning) | 🚀 Aspiring Software Engineer<br><br>🔭 Currently learning Spring Boot & Backend Development<br>🛠️ Building scalable backend projects and APIs<br>🧠 Strong foundation in Data Structures & Algorithms (350+ problems solved)<br>🌱 Exploring system design & real-world application development<br>🎯 Actively preparing for SDE Internships<br>⚡ Fun fact: I enjoy building backend systems and solving real-world problems
 
 
 ## 🌐 Socials:
